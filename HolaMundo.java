@@ -10,7 +10,14 @@ public class HolaMundo {
         System.out.print("Ingresa tu edad: ");
         int edad = sc.nextInt();
 
-        System.out.println("Hola " + nombre + ", tienes " + edad + " años.");
+        if (edad >= 18) {
+            System.out.println(nombre + ", eres mayor de edad.");
+        } else {
+            System.out.println(nombre + ", eres menor de edad.");
+        }
+
+        int futuro = edad + 10;
+        System.out.println("En 10 años tendrás " + futuro + " años.");
 
         sc.close();
     }
