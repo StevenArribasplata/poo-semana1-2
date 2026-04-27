@@ -7,7 +7,10 @@ public class HolaMundo {
         System.out.print("Ingresa tu nombre: ");
         String nombre = sc.nextLine();
 
-        System.out.println("Hola " + nombre);
+        System.out.print("Ingresa tu edad: ");
+        int edad = sc.nextInt();
+
+        System.out.println("Hola " + nombre + ", tienes " + edad + " años.");
 
         sc.close();
     }
