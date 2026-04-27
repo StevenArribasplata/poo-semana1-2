@@ -6,31 +6,27 @@ public class HolaMundo {
 
         Scanner sc = new Scanner(System.in);
 
-        // ENCABEZADO
-        System.out.println("=====================================");
-        System.out.println("   DATOS PERSONALES DEL ESTUDIANTE   ");
-        System.out.println("=====================================");
+        System.out.println("===== SISTEMA DE DATOS =====");
 
-        // DATOS FIJOS
-        System.out.println("Nombre: Steven Arribasplata");
-        System.out.println("Universidad: Universidad Privada del Norte");
-        System.out.println("Carrera: Ingenieria de Sistemas");
-        System.out.println("Correo: N00243860@upn.pe");
+        System.out.print("Nombre: ");
+        String nombre = sc.nextLine();
 
-        System.out.println("=====================================");
-
-        // INTERACCIÓN
-        System.out.print("Ingresa tu edad: ");
+        System.out.print("Edad: ");
         int edad = sc.nextInt();
 
-        if (edad >= 18) {
-            System.out.println("Eres mayor de edad.");
-        } else {
-            System.out.println("Eres menor de edad.");
-        }
+        System.out.print("Altura (m): ");
+        double altura = sc.nextDouble();
 
-        int futuro = edad + 5;
-        System.out.println("En 5 años tendrás: " + futuro + " años.");
+        System.out.println("\n--- RESULTADOS ---");
+        System.out.println("Nombre: " + nombre);
+        System.out.println("Edad: " + edad);
+        System.out.println("Altura: " + altura);
+
+        if (edad >= 18) {
+            System.out.println("Estado: Mayor de edad");
+        } else {
+            System.out.println("Estado: Menor de edad");
+        }
 
         sc.close();
     }
